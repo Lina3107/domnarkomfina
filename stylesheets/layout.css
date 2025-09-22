@@ -1,0 +1,151 @@
+/* body {
+background-color: 
+    } */
+/* .headOne {
+  font-family: sans-serif;
+  font-size: 21px;
+  font-weight: bold;
+  line-height: 24px;
+  padding-top: 80px;
+  padding-bottom: 36px;
+  padding-left: 60px;
+}
+.headTwo {
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 19px;
+  padding-top: 25px;
+  padding-bottom: 15px;
+  padding-left: 60px;
+}
+.headThree {
+  font-family: sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 19px;
+  padding-top: 25px;
+  padding-bottom: 15px;
+  padding-left: 60px;
+}
+.mainText {
+  font-family: sans-serif;
+  font-size: 12px;
+  line-height: 20px;
+  padding-top: 17px;
+  padding-bottom: 17px;
+  padding-left: 60px;
+}
+.quoteStyle {
+  border-left: 3px solid;
+  font-size: 11px;
+  margin-left: 90px;
+  padding: 15px 30px;
+  padding-left: 17px;
+  font-family: sans-serif;
+} */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "PT Sans", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ol,
+ul,
+blockquote,
+hr {
+  width: 700px;
+  margin: 0 auto;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "PT Sans Caption", sans-serif;
+  font-weight: bold;
+}
+p,
+blockquote,
+ol,
+ul {
+  font-size: 20px;
+  line-height: 28px;
+  margin-bottom: 30px;
+}
+img {
+  width: 1024px;
+  margin: 0 auto;
+  display: block;
+}
+h1 + p {
+  color: rgba(0, 0, 0, 0.4);
+  font-size: 22px;
+}
+a {
+  color: inherit;
+}
+h1 {
+  margin: 50px auto;
+  font-size: 38px;
+  line-height: 44px;
+}
+h2 {
+  margin-top: 40px;
+  font-size: 32px;
+  line-height: 36px;
+}
+h3 {
+  margin-top: 36px;
+  font-size: 28px;
+  line-height: 32px;
+}
+h4 {
+  margin-top: 32px;
+  font-size: 24px;
+  line-height: 28px;
+}
+h5 {
+  margin-top: 28px;
+  font-size: 22px;
+  line-height: 24px;
+}
+hr {
+  width: 1024px;
+  margin: 20px auto;
+}
+h2 + p,
+h3 + p,
+h4 + p,
+h5 + p {
+  margin-top: 10px;
+}
+ul {
+  list-style-type: disc;
+  padding-left: 30px;
+}
+ol {
+  list-style-type: decimal;
+  padding-left: 30px;
+}
+li {
+  margin: 8px auto;
+}
+.quoteStyle {
+  font-style: italic;
+  position: relative;
+}
+.quoteStyle::before {
+  content: "";
+  width: 3px;
+  height: 100%;
+  background-color: black;
+  position: absolute;
+  top: 0;
+  left: -17px;
+}
